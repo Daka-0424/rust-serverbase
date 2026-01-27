@@ -1,0 +1,12 @@
+[package]
+name = "backend-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.4"
+actix-rt = "2.9"
+sea-orm = { version = "1.1", features = ["sqlx-mysql", "runtime-tokio-native-tls", "macros"] }
+tokio = { version = "1", features = ["full"] }
+redis = { version = "0.27", features = ["tokio-comp"] }
+dotenvy = "0.15"

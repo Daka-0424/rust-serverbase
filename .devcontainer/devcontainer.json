@@ -1,15 +1,24 @@
 {
-  "name": "Rust Server",
-  "dockerComposeFile": ["../compose.yaml", "compose.override.yaml"],
+  "name": "Rust Backend Server",
+
+  "dockerComposeFile": [ "../compose.yml", "compose.override.yml" ],
+
   "service": "backend",
+
   "workspaceFolder": "/app",
+  
   "customizations": {
     "vscode": {
       "extensions": [
-        "rust-lang.rust",
+        "rust-lang.rust-analyzer",
         "vadimcn.vscode-lldb",
-        "GitHub.copilot"
-      ]
+        "serayuzgur.crates",
+        "GitHub.copilot",
+				"mhutchie.git-graph"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
     }
   }
 }

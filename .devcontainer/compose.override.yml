@@ -1,7 +1,6 @@
-version: '3.8'
 services:
   backend:
     command: sleep infinity
     build:
       context: .
-      dockerfile: .devcontainer/Dockerfile.overrride
+      dockerfile: .devcontainer/override.Dockerfile
